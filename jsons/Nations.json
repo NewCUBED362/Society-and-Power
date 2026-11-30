@@ -271,6 +271,26 @@
 	           "Suzhou","Mingzhou","Fuzhou","Quanzhou","Jingzhou","Xiangyang","Yizhou","Bianzhou","Dengzhou","Youzhou",
 	           "Liangzhou","Shazhou","Xizhou","Kucha","Khotan"],
   },
+  {
+    "name": "The Zulu",
+    "leaderName": "Shaka",
+	"favoredReligion": "Christianity",
+	"startBias": ["Plains","Avoid [Tundra]"],
+
+	"declaringWar": "Darling, your time here is over, you can leave.",
+	"attacked": "A group armed with swords wailing restlessly, should I call this behavior an art?",
+	"defeated": "Please, if you believe that you can deal with and abandon it, do you believe that it will be as you envisioned?",
+	"introduction": "I am Wu Zetian, loved and feared by the people, the only queen in all of China.",
+
+    "neutralHello": "How are you, today?",
+    "hateHello": "Oh, it's you?",
+    "tradeRequest": "My friend, do you think you can accept this request?",
+
+    "innerColor": [247,214,1],
+    "outerColor": [202,20,20],
+    "uniqueName": "The Zulu",
+    "cities": ["Ulundi"],
+  },
 // City-States
   {
     "name": "Dur-Sharrukin",

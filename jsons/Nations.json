@@ -286,8 +286,8 @@
     "hateHello": "Oh, it's you?",
     "tradeRequest": "My friend, do you think you can accept this request?",
 
-    "innerColor": [247,214,1],
-    "outerColor": [202,20,20],
+    "innerColor": [255,255,255],
+    "outerColor": [120,61,2],
     "uniqueName": "The Zulu",
     "cities": ["Ulundi","Umgungundlovu","Bulawayo","KwaDukuza","Nongoma","oNdini","Nodwengu","Ndonakusuka","Babanango","Khangela",
 			   "KwaHlomendlini","Hlobane","eThekwini","Mlambongwenya","Eziqwaqweni","eMangweni","Isiphezi","Masotsheni","Mtunzini","Nyakamubi","Dumazulu",

@@ -26,5 +26,19 @@
     "allyBonusUniques": ["[+2 Science] [in capital]",
                          "[+1 Science] [in all cities]"],
     "color": [0,79,206],
+  },
+  {
+    "name": "Mercantile",
+    "friendBonusUniques": ["[+2 Gold] [in capital]"],
+    "allyBonusUniques": ["[+2 Gold] [in capital]",
+                         "[+1 Gold] [in all cities]"],
+    "color": [0,79,206],
+  },
+  {
+    "name": "Religious",
+    "friendBonusUniques": ["[+2 Faith] [in capital]"],
+    "allyBonusUniques": ["[+2 Faith] [in capital]",
+                         "[+1 Faith] [in all cities]"],
+    "color": [255,255,255],
   }
 ]

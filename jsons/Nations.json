@@ -403,6 +403,18 @@
     "cities": ["Mparntwe"],
   },
   {
+    "name": "Prague",
+	"cityStateType": "Cultured",
+
+    "declaringWar": "You leave us no choice. War it must be.",
+    "attacked": "Very well, this shall not be forgotten.",
+    "defeated": "You have defiled the sacred paths we all must walk... I can at least take comfort in the knowledge that I will not witness the gods' revenge.",
+
+    "innerColor": [109,0,205],
+    "outerColor": [0,0,0],
+    "cities": ["Prague"],
+  },
+  {
     "name": "Wiryeseong",
 	"cityStateType": "Scientific",
 

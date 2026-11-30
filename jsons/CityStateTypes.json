@@ -32,7 +32,7 @@
     "friendBonusUniques": ["[+2 Gold] [in capital]"],
     "allyBonusUniques": ["[+2 Gold] [in capital]",
                          "[+1 Gold] [in all cities]"],
-    "color": [0,79,206],
+    "color": [247,214,1],
   },
   {
     "name": "Religious",

@@ -289,7 +289,9 @@
     "innerColor": [247,214,1],
     "outerColor": [202,20,20],
     "uniqueName": "The Zulu",
-    "cities": ["Ulundi"],
+    "cities": ["Ulundi","Umgungundlovu","Bulawayo","KwaDukuza","Nongoma","oNdini","Nodwengu","Ndonakusuka","Babanango","Khangela",
+			   "KwaHlomendlini","Hlobane","eThekwini","Mlambongwenya","Eziqwaqweni","eMangweni","Isiphezi","Masotsheni","Mtunzini","Nyakamubi","Dumazulu",
+			   "Hlatikulu","Mthonjaneni","Empangeni","Pongola","Tugela","Kwamashu","Ingwavuma","Hluhluwe","Matubatuba","Mhlahlandlela"],
   },
 // City-States
   {

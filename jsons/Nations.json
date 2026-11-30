@@ -274,8 +274,8 @@
   {
     "name": "The Zulu",
     "leaderName": "Shaka",
-	"favoredReligion": "Christianity",
-	"startBias": ["Plains","Avoid [Tundra]"],
+	"favoredReligion": "Amatongo",
+	"startBias": ["Avoid [Jungle]"],
 
 	"declaringWar": "Darling, your time here is over, you can leave.",
 	"attacked": "Strong words, but they quaver on your lips. Already I see you weaken in fear.",

@@ -474,6 +474,18 @@
     "outerColor": [0,0,0],
     "cities": ["Cahokia"],
   },
+  {
+    "name": "Colombo",
+	"cityStateType": "Mercantile",
+
+    "declaringWar": "You leave us no choice. War it must be.",
+    "attacked": "Very well, this shall not be forgotten.",
+    "defeated": "It appears I have been bested, however I feel no fear as I know that my people will be led by a ruler more competent than I.",
+
+    "innerColor": [247,214,1],
+    "outerColor": [0,0,0],
+    "cities": ["Colombo"],
+  },
 	//Barbarian
   {
 	"name": "Barbarians",

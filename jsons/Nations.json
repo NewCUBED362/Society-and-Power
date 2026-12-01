@@ -486,6 +486,18 @@
     "outerColor": [0,0,0],
     "cities": ["Colombo"],
   },
+  {
+    "name": "Genoa",
+	"cityStateType": "Mercantile",
+
+    "declaringWar": "You leave us no choice. War it must be.",
+    "attacked": "Very well, this shall not be forgotten.",
+    "defeated": "A shame. I was starting to enjoy my fineries.",
+
+    "innerColor": [247,214,1],
+    "outerColor": [0,0,0],
+    "cities": ["Genoa"],
+  },
 	//Barbarian
   {
 	"name": "Barbarians",

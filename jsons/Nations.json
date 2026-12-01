@@ -498,6 +498,18 @@
     "outerColor": [0,0,0],
     "cities": ["Genoa"],
   },
+  {
+    "name": "Bratislava",
+	"cityStateType": "Religious",
+
+    "declaringWar": "You leave us no choice. War it must be.",
+    "attacked": "Very well, this shall not be forgotten.",
+    "defeated": "My wits have betrayed me, and I could not act in time to stop you... You might have won this time, but my people will persevere and our nation shall rise again!",
+
+    "innerColor": [255,255,255],
+    "outerColor": [0,0,0],
+    "cities": ["Bratislava"],
+  },
 	//Barbarian
   {
 	"name": "Barbarians",

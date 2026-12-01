@@ -502,13 +502,25 @@
     "name": "Bratislava",
 	"cityStateType": "Religious",
 
-    "declaringWar": "You leave us no choice. War it must be.",
-    "attacked": "Very well, this shall not be forgotten.",
+	"declaringWar": "By god's grace we will not allow these atrocities to occur any longer. We declare war!",
+	"attacked": "May god have mercy on your evil soul.",
     "defeated": "My wits have betrayed me, and I could not act in time to stop you... You might have won this time, but my people will persevere and our nation shall rise again!",
 
     "innerColor": [255,255,255],
     "outerColor": [0,0,0],
     "cities": ["Bratislava"],
+  },
+  {
+    "name": "Jerusalem",
+	"cityStateType": "Religious",
+
+	"declaringWar": "By god's grace we will not allow these atrocities to occur any longer. We declare war!",
+	"attacked": "May god have mercy on your evil soul.",
+    "defeated": "My Lord has punished my people, but we shall return to the light.",
+
+    "innerColor": [255,255,255],
+    "outerColor": [0,0,0],
+    "cities": ["Jerusalem"],
   },
 	//Barbarian
   {

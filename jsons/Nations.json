@@ -468,9 +468,9 @@
 
     "declaringWar": "You leave us no choice. War it must be.",
     "attacked": "Very well, this shall not be forgotten.",
-    "defeated": "We... Defeated? No... We had so much work to do!",
+    "defeated": "I have a victory gift for you. It's just... in my other town. We should go there... together. This is in no way suspicious.",
 
-    "innerColor": [255,129,18],
+    "innerColor": [247,214,1],
     "outerColor": [0,0,0],
     "cities": ["Cahokia"],
   },

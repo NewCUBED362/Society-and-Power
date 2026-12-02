@@ -83,140 +83,161 @@ NationIcons/Rome
   index: -1
 NationIcons/The Aztecs
   rotate: false
-  xy: 1908, 140
+  xy: 112, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Wu Zhou
+NationIcons/The Zulu
   rotate: false
   xy: 1772, 112
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
+NationIcons/Wu Zhou
+  rotate: false
+  xy: 1908, 112
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ReligionIcons/Amatongo
+  rotate: false
+  xy: 220, 10
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
 ReligionIcons/Chaldaenism
   rotate: false
-  xy: 112, 10
+  xy: 322, 10
   size: 94, 94
   orig: 94, 94
   offset: 0, 0
   index: -1
 ReligionIcons/Imperial Cult
   rotate: false
-  xy: 214, 10
+  xy: 424, 10
   size: 94, 94
   orig: 94, 94
   offset: 0, 0
   index: -1
 ReligionIcons/Mahayana
   rotate: false
-  xy: 316, 10
+  xy: 526, 10
   size: 94, 94
   orig: 94, 94
   offset: 0, 0
   index: -1
 ReligionIcons/Tlateomatiliztli
   rotate: false
-  xy: 418, 10
+  xy: 628, 10
   size: 94, 94
   orig: 94, 94
   offset: 0, 0
   index: -1
 ResourceIcons/Bronze
   rotate: false
-  xy: 520, 40
+  xy: 730, 40
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TechIcons/Celestial Navigation
   rotate: false
-  xy: 592, 40
+  xy: 802, 40
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TechIcons/Code of Law
   rotate: false
-  xy: 736, 40
+  xy: 946, 40
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TechIcons/Creative Art
   rotate: false
-  xy: 808, 40
+  xy: 1018, 40
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TechIcons/Fire
   rotate: false
-  xy: 880, 40
+  xy: 1090, 40
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TechIcons/Fishing
   rotate: false
-  xy: 952, 40
+  xy: 1162, 40
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TechIcons/Flint Knapping
   rotate: false
-  xy: 1024, 40
+  xy: 1234, 40
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TechIcons/Shipbuilding
   rotate: false
-  xy: 1240, 40
+  xy: 1450, 40
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
+TileSets/FantasyHex/Tiles/City center-Neolithic era
+  rotate: false
+  xy: 1522, 36
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
 TileSets/FantasyHex/Units/Chariot
   rotate: false
-  xy: 1312, 76
+  xy: 1522, 76
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Footman
   rotate: false
-  xy: 1312, 40
+  xy: 1562, 76
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Man-at-Arms
   rotate: false
-  xy: 1352, 76
+  xy: 1562, 40
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Chariot
   rotate: false
-  xy: 664, 48
+  xy: 874, 48
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Footman
   rotate: false
-  xy: 1096, 48
+  xy: 1306, 48
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Man-at-Arms
   rotate: false
-  xy: 1168, 48
+  xy: 1378, 48
   size: 64, 56
   orig: 64, 56
   offset: 0, 0

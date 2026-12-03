@@ -194,9 +194,15 @@
       {
         "name": "Shū Tóng Wén, Chē Tóng Guǐ",
         "row": 1,
-        "column": 7,
+        "column": 1,
         "uniques": ["[+1 Science] from all [Library] buildings",
                     "[+1 Gold] from all [Market] buildings"],
+      },
+      {
+        "name": "Fǎzhì",
+        "row": 1,
+        "column": 3,
+        "uniques": ["[-15]% Unhappiness from [Population] [in all cities]"],
       },
       {
         "name": "Qin and Han Culture Complete",

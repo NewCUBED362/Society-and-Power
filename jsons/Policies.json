@@ -211,6 +211,13 @@
         "uniques": ["[+1 Food, +1 Production] from all [Granary] buildings"],
       },
       {
+        "name": "Chá Jǔ Zhì",
+        "row": 2,
+        "column": 1,
+        "requires": ["Shū Tóng Wén, Chē Tóng Guǐ"],
+        "uniques": ["[Great Prophet] is earned [+15]% faster"], // change to great scientists later
+      },
+      {
         "name": "Qin and Han Culture Complete",
         "uniques": ["[+1 Culture] [in capital]",
                     "[+1 Happiness] from all [Monument] buildings"],

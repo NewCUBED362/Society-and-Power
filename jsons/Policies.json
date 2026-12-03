@@ -225,6 +225,13 @@
         "uniques": ["[+1 Science, +1 Happiness] from all [Shrine] buildings"],
       },
       {
+        "name": "Tōng Xīyù",
+        "row": 3,
+        "column": 1,
+        "requires": ["Chá Jǔ Zhì","Rújiā Zhèngtǒng"],
+        "uniques": ["[+2 Gold] from each Trade Route"],
+      },
+      {
         "name": "Qin and Han Culture Complete",
         "uniques": ["[+1 Culture] [in capital]",
                     "[+1 Happiness] from all [Monument] buildings"],

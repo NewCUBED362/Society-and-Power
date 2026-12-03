@@ -185,5 +185,23 @@
                     "[+1 Happiness] from all [Monument] buildings"],
       }
     ]
+  },
+  {
+    "name": "Qin and Han Culture",
+    "era": "Ancient era",
+    "policies": [
+      {
+        "name": "Shū Tóng Wén, Chē Tóng Guǐ",
+        "row": 1,
+        "column": 7,
+        "uniques": ["[+1 Culture] [in all cities]",
+                    "[+15]% Production when constructing [Monument] buildings [in all cities]"],
+      },
+      {
+        "name": "Qin and Han Culture Complete",
+        "uniques": ["[+1 Culture] [in capital]",
+                    "[+1 Happiness] from all [Monument] buildings"],
+      }
+    ]
   }
 ]

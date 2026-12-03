@@ -241,8 +241,7 @@
       },
       {
         "name": "Qin and Han Culture Complete",
-        "uniques": ["[+1 Culture] [in capital]",
-                    "[+1 Happiness] from all [Monument] buildings"],
+        "uniques": ["[+1 Faith, +1 Happiness] [in all cities]"],
       }
     ]
   }

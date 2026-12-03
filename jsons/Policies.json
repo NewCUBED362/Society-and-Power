@@ -189,13 +189,14 @@
   {
     "name": "Qin and Han Culture",
     "era": "Ancient era",
+    "uniques": ["[+1 Culture, +1 Production] [in capital]"],
     "policies": [
       {
         "name": "Shū Tóng Wén, Chē Tóng Guǐ",
         "row": 1,
         "column": 7,
-        "uniques": ["[+1 Culture] [in all cities]",
-                    "[+15]% Production when constructing [Monument] buildings [in all cities]"],
+        "uniques": ["[+1 Science] from all [Library] buildings",
+                    "[+1 Gold] from all [Market] buildings"],
       },
       {
         "name": "Qin and Han Culture Complete",

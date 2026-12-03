@@ -218,6 +218,13 @@
         "uniques": ["[Great Prophet] is earned [+15]% faster"], // change to great scientists later
       },
       {
+        "name": "Rújiā Zhèngtǒng",
+        "row": 2,
+        "column": 3,
+        "requires": ["Fǎzhì"],
+        "uniques": ["[+1 Science, +1 Happiness] from all [Shrine] buildings"],
+      },
+      {
         "name": "Qin and Han Culture Complete",
         "uniques": ["[+1 Culture] [in capital]",
                     "[+1 Happiness] from all [Monument] buildings"],

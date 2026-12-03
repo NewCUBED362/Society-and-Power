@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Julius",
+    "production": 6,
+    "food": 5,
+    "gold": 8,
+    "science": 5,
+    "culture": 5,
+    "happiness": 6,
+    "faith": 4,
+    "military": 7,
+    "aggressive": 5,
+    "declareWar": 6,
+    "commerce": 4,
+    "diplomacy": 7,
+    "loyal": 4,
+    "expansion": 8,
+    "denounceWillingness": 7,
+    "priorities": {
+      "Hellenic Culture": 2,
+      "Roman Culture": 9,
+      "Qin and Han Culture": 1,
+    }
+  },
+]

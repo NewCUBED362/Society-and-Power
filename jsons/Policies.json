@@ -232,6 +232,14 @@
         "uniques": ["[+2 Gold] from each Trade Route"],
       },
       {
+        "name": "Yán Tiě Guān Yíng",
+        "row": 3,
+        "column": 5,
+        "requires": ["Zhòng Nóng Yì Shāng"],
+        "uniques": ["[+1 Gold] from [Salt] tiles [in all cities]",
+                    "[+1 Gold] from [Iron] tiles [in all cities]"],
+      },
+      {
         "name": "Qin and Han Culture Complete",
         "uniques": ["[+1 Culture] [in capital]",
                     "[+1 Happiness] from all [Monument] buildings"],

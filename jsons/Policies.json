@@ -205,6 +205,12 @@
         "uniques": ["[-15]% Unhappiness from [Population] [in all cities]"],
       },
       {
+        "name": "Zhòng Nóng Yì Shāng",
+        "row": 1,
+        "column": 5,
+        "uniques": ["[+1 Food, +1 Production] from all [Granary] buildings"],
+      },
+      {
         "name": "Qin and Han Culture Complete",
         "uniques": ["[+1 Culture] [in capital]",
                     "[+1 Happiness] from all [Monument] buildings"],

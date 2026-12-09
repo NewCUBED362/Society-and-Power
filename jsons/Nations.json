@@ -63,6 +63,9 @@
 	"startBias": ["Forest","Jungle"],
 	"personality": "Chandragupta",
 
+	"startIntroPart1": "From the first stirrings of life beneath water... to the great beasts of the Stone Age... to man taking his first upright steps, you have come far. Now begins your greatest quest: from this early cradle of civilization on towards the stars.",
+	"startIntroPart2": "Trust your ambition, Chandragupta, for it led you to unify all of India. Unleash war elephants upon any rival who curses your name, proud Mauryan king. Once you reclaim the land for your people, your stepwells shall see it flourish. May the borders of your empire expand forever.",
+
     "declaringWar": "Your territory could be much improved under Indian rule. Best I see it through.",
     "attacked": "India does not fear war. The most you can do is slow our rightful advance.",
     "defeated": "You learned my own lessons far too well. I instructed you in my own demise.",

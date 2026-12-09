@@ -68,4 +68,27 @@
       "Qin and Han Culture": 1,
     }
   },
+  {
+    "name": "Chandragupta",
+    "production": 9,
+    "food": 7,
+    "gold": 8,
+    "science": 6,
+    "culture": 6,
+    "happiness": 6,
+    "faith": 5,
+    "military": 10,
+    "aggressive": 9,
+    "declareWar": 9,
+    "commerce": 7,
+    "diplomacy": 6,
+    "loyal": 9,
+    "expansion": 10,
+    "denounceWillingness": 7,
+    "priorities": {
+      "Hellenic Culture": 2,
+      "Roman Culture": 1,
+      "Qin and Han Culture": 3,
+    }
+  },
 ]

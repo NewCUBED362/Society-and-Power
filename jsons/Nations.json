@@ -90,6 +90,9 @@
 	"favoredReligion": "Islam",
 	"startBias": ["Flood plains","Desert"],
 
+	"startIntroPart1": "Blessed queen of the Nile, the glory of Isis shines upon you, oh great Cleopatra Philopator, ruler of the Ptolemaic Kingdom of Egypt. Appointed as joint ruler with your younger brother, you were faced with many difficult situations early in your reign, with the nation in turmoil, famine in abundance and floods in deficit. Eager to rule alone, you acted on these problems yourself, leading your brother to depose you despite your efforts. As Rome’s shadow fell across the Mediterranean, you led the once mighty kingdom of the Ptolemaic dynasty during a time of turmoil. An excellent diplomat, you secured the favour of the Romans and thus, ensured the survival of Egypt as an independent nation and your return to life as the soul monarch. Challenges to your throne were seen off time and time again by your legendary wisdom, striking deals to ensure your survival while the world around descended into civil war. Though you too succumbed to the ravages of this conflict, you will be remembered as Egypt’s last great ruler, one truly beloved by the people.",
+	"startIntroPart2": "Cleopatra, it is time for you to return to your land once more! Great Amun-Ra has shone upon you; he calls upon you to reunite your people, to begin a new epoch for Egypt. Will you see the lifeblood of your people, the Nile, bring unprecedented harvests yet again? Will you fend off all challengers for your throne? Will you build a civilisation that can stand the test of time?",
+
     "declaringWar": "I have had enough with you. May Amun Ra guide us!",
     "attacked": "Hah! Osiris will be pleased to welcome my enemies.",
     "defeated": "Egypt is lost. If I can't embrace my love, I will embrace the asps.",
